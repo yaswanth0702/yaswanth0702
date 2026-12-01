@@ -108,45 +108,17 @@ Integrated a **Multi-Scale Convolutional Attention (MSCA)** module into the nnWN
 
 ---
 
-### 💬 [NLP Table-To-Text Generation Using LLMs](https://github.com/yaswanth0702/NLP-Table-To-Text-Using-LLM)
-> Python · NLP · BART · Gemini · Mistral · HuggingFace
-
-Benchmarked **BART, Gemini, and Mistral** for structured table-to-text generation. Evaluated using BLEU, ROUGE, METEOR, and BERTScore metrics to compare factual accuracy and text fluency.
-
----
-
-### 🤖 [Political Self-Awareness in Large Language Models](https://github.com/yaswanth0702/Political-Self-Awareness-in-Large-Language-Models)
-> Python · NLP · LLM Evaluation · Fact-Checking
-
-Analyzed responses from multiple LLMs using real-world fact-check datasets to evaluate political self-awareness and bias. Compared model behavior across ideologically diverse prompts.
-
----
-
-### 🚗 [Vehicle Transport Pricing Platform](https://github.com/yaswanth0702/vehicle-transport-pricing-platform)
-> Java · Spring Boot · MySQL · REST API · React
-
-Full-stack web application for vehicle transport cost estimation. Built RESTful APIs with Spring Boot backend, MySQL database integration, and React frontend with dynamic pricing logic.
-
----
-
-### 🔍 [SQL Heuristic Query Optimizer](https://github.com/yaswanth0702/sql-heuristic-query-optimizer)
-> Python · Relational Algebra · Query Optimization · Database Systems
-
-Python-based query optimization system using relational algebra transformations and heuristic techniques to improve SQL query execution efficiency.
-
----
-
-### 🛡️ [Insurance Fraud Detection](https://github.com/yaswanth0702/Insurance-Fraud-Detection---ML)
-> Python · Scikit-learn · Classification · Imbalanced Data
-
-Machine learning pipeline to detect fraudulent insurance claims using classification algorithms. Applied feature engineering and class imbalance handling techniques for improved precision.
+### 📂 More Projects
+[NLP Table-to-Text with LLMs](https://github.com/yaswanth0702/NLP-Table-To-Text-Using-LLM) · [Political Self-Awareness in LLMs](https://github.com/yaswanth0702/Political-Self-Awareness-in-Large-Language-Models) · [Vehicle Transport Pricing Platform](https://github.com/yaswanth0702/vehicle-transport-pricing-platform) · [SQL Heuristic Query Optimizer](https://github.com/yaswanth0702/sql-heuristic-query-optimizer) · [Insurance Fraud Detection](https://github.com/yaswanth0702/Insurance-Fraud-Detection---ML)
 
 ---
 
 ## 📊 GitHub Stats
 
-![Yaswanth's GitHub Stats](https://github-readme-stats.vercel.app/api?username=yaswanth0702&show_icons=true&theme=dark&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=yaswanth0702&layout=compact&theme=dark&hide_border=true)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yaswanth0702&layout=compact&langs_count=8&hide=jupyter%20notebook,html,css,dockerfile,hcl,plpgsql&size_weight=0.5&count_weight=0.5&theme=dark&hide_border=true&cache_seconds=21600" alt="Top Languages" height="170" />
+  <img src="https://streak-stats.demolab.com?user=yaswanth0702&theme=dark&hide_border=true" alt="GitHub Streak" height="170" />
+</p>
 
 ---
 
